@@ -1,5 +1,3 @@
-[![SVG](https://your-image-url)](https://github.com/themoriarti)
-
 ### Hi there 👋
 
 I'm a Platform Engineer focused on building **simple, reliable and automated infrastructure**.
