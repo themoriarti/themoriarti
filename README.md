@@ -10,7 +10,7 @@ I enjoy working at the boundary between **platform engineering, cloud infrastruc
 * 🧩 **Kubernetes & Cloud Native** — orchestration, networking, storage and platform automation
 * 🖥️ **Proxmox & Private Cloud** — exploring lightweight virtualization and infrastructure platforms
 * 🦀 **Low-level infrastructure** — learning Zig and building system-level components for cloud infrastructure
-* 🤖 **AI Infrastructure & Agentic SDLC** — exploring infrastructure and automation for AI-powered development
+* 🤖 **LLM Infrastructure & Agentic SDLC** — exploring infrastructure and automation for LLM-powered development
 * ⚙️ **Infrastructure automation** — GitOps, IaC and eliminating repetitive operational work
 
 ### Current projects
